@@ -3,6 +3,8 @@
 Written for Consumers: what a mod building against Railworks can use, or will see change. A published version never changes: a fix is the next patch (`docs/agents/releases.md`).
 
 ## Unreleased
+
+## 0.2.2
 - Railworks now requires Groundworks 0.8 (`[0.8.0,0.9)`), the one the -works mods load together; it no longer loads with Groundworks 0.7. Nothing in Railworks changes with it: no Railworks item starts a Stretch, so Groundworks' new **Stretch** key (`N`) does nothing with one in hand.
 
 ## 0.2.1
